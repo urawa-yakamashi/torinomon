@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=10.0, user-scalable=yes">
+	<title>対局時計</title>
+	<link rel="stylesheet" type="text/css" href="./chessClock.css">
+	<script language="JavaScript" charset="utf-8" src="stopWatch.js"></script>
+	<script language="JavaScript" charset="utf-8" src="chessClock.js"></script>
+</head>
+<body>
+	<main>
+		<div id="themeSpace">
+			<div id="theme">
+				<!-- 画像を埋め込む -->
+				<img width="100%" height="100%" src="img/default.png">
+				<p id="themeText">ここにお題が表示されます。</span>
+			</div>
+		</div>
+		<div id="tableArea">
+			<div id="individual">
+				<div class="clockArea">
+					<div class="teamMode" id="dispToraLArea">
+						<span class="dispTeamNameA">残り対局時間</span>
+						<div id="dispToraLWrap"><span id="dispToraL">06:00</span></div>
+					</div>
+					<div class="teamMode" id="initialsArea">
+						<input class="initials" type="text" name="name">
+					</div>
+					<div class="teamMode" id="dispToraRArea">
+						<span class="dispTeamNameB">残り持ち時間</span>
+						<div id="dispToraRWrap"><span id="dispToraR">00:30</span></div>
+					</div>
+				</div>
+				<div id="buttonArea">
+					<div id="buttonWrap">
+						<input class="btn" id='startI' type="button" value="START" onclick="startClickPoss()">
+						<input class='btn' id='stopI' type='button' value='STOP' onclick="stopClickPoss()">
+						<input class="btn" id='resetI' type="button" value="TIME RESET" onclick="resetClickPoss()">
+						<input class="btn" id='startToraR' type="button" value="sideR START" onclick="startClickPoss('right')">
+						<input class='btn' id='stopToraR' type="button" value="sideR STOP" onclick="stopClickPoss('right')">
+						<input class="btn" id='resetToraR' type="button" value="sideR TIME RESET" onclick="resetClickPoss('right')">
+					</div>
+				</div>
+			</div>
+			<div id="team">
+				<div class="clockArea">
+					<div class="teamMode" id="dispAArea">
+						<span class="dispTeamNameA">下手側</span>
+						<div id="dispAWrap"><span id="dispA">00:00:00</span></div>
+					</div>
+					<div class="teamMode" id="initialsArea">
+						<!-- ひらがなを表示するエリア -->
+						<input class="initials" type="text" name="name">
+					</div>
+					<div class="teamMode" id="dispBArea">
+						<span class="dispTeamNameB">上手側</span>
+						<div id="dispBWrap"><span id="dispB">00:00:00</span></div>
+					</div>
+				</div>
+				<div id="buttonArea">
+					<div id="buttonWrap">
+						<!-- <input class="btn" id = "minus1m" type="button" value="Penalty&#13;&#10;-1m" onclick="NowTimeSet(-60)"> -->
+						<input class="btn" id = "minus1m" type="button" value="-1m" onclick="NowTimeSet(-60)">
+						<input class="btn" type="button" value="CHANGE+15" onclick="changePlusClickPoss()">
+						<input class="btn" type="button" value="CHANGE" onclick="changeClickPoss()">
+						<input class="btn" id = "startT" type="button" value="START" onclick="startClickPoss()">
+						<input class="btn" id = "stopT" type="button" value="STOP" onclick="stopClickPoss()">
+						<input class="btn" id = "resetT" type="button" value="TIME RESET" onclick="resetClickPoss()">
+					</div>
+				</div>
+			</div>
+		<div id="settingArea">
+			<div id="settingWrap">
+				<input id = "modeChange" type="button" value="モード" onclick="modeChange()">
+				<input class="btn" id = "theme" type="button" value="前へ" onclick="themeChange(-1)">
+				<input class="btn" id = "prev" type="button" value="前へ" onclick="themeChange(-1)">
+				<input class="btn" id = "next" type="button" value="次へ" onclick="themeChange(1)">
+				<input class="btn" id = "plus1m" type="button" value="+1m" onclick="NowTimeSet(60)">
+				<input class="btn" id = "plus10s" type="button" value="+10s" onclick="NowTimeSet(10)">
+				<input class="btn" id = "plus1s" type="button" value="+1s" onclick="NowTimeSet(1)">
+				<input class="btn" id = "minus1m" type="button" value="-1m" onclick="NowTimeSet(-60)">
+				<input class="btn" id = "minus10s" type="button" value="-10s" onclick="NowTimeSet(-10)">
+				<input class="btn" id = "minus1s" type="button" value="-1s" onclick="NowTimeSet(-1)">
+			</div>
+		</div>
+	</main>
+	<script type="text/javascript">
+		pageInt();
+		chessClockInt();
+		themeInt();
+	</script>
+</body>
+</html>

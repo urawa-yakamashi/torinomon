@@ -1,0 +1,210 @@
+@charset "UTF-8";
+@font-face {
+	font-family: 'digital';
+	src: url("font/DSEG7Modern-Italic.ttf");
+}
+
+@font-face {
+	font-family: 'yujiSyuku';
+	src: url("font/YujiSyuku-Regular.ttf");
+}
+
+body {
+	background-color:#76f400;
+	background-image:url(img/tatami.png)
+}
+
+select{
+	-webkit-appearance: none;
+	appearance: none; 
+}
+
+/* .all { */
+main {
+	width: 100%;
+	height: 100%;
+	min-width: 280px;
+	/* margin-left: auto; */
+	margin: auto;
+
+}
+
+#tableArea {
+	display: block;
+	background-color:#9a5500;
+	/* margin-top: 20px; */
+	margin: auto;
+	padding: 2% 5%;
+	width: 90%;
+	height: 30%;
+}
+
+#individual{
+	width: 100%;
+	height: 100%;
+	/* padding: 30px 50px 0; */
+	margin: auto;
+	display: block;
+}
+
+#team{
+	width: 100%;
+	height: 100%;
+	/* padding: 30px 115px 0; */
+	margin: auto;
+	display: none;
+}
+
+#teamContents{
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.clockArea{
+	display: block;
+	width: 100%;
+	height: 220px;
+	/* margin: 115px 5% 0; */
+}
+
+.teamMode {
+	float: left; 
+}
+
+#dispAArea,#dispBArea,#dispToraLArea,#dispToraRArea{
+	width: 33%;
+}
+
+.dispTeamNameA,.dispTeamNameB {
+	display: block;
+	text-align: center;
+	width: 100%;
+	font-weight: bold;
+	color: #ffffff;
+	/* margin-right: auto; */
+	font-size:30px;
+
+}
+#dispAWrap,#dispBWrap,#dispToraLWrap,#dispToraRWrap{
+	background-color: #def2e7;
+}
+
+#dispA,#dispB,#dispToraLWrap,#dispToraRWrap {
+	display: block;
+	width: 100%;
+	font-family: "digital", sans-serif;
+	font-weight: bold;
+	font-size: 100px;
+	text-align: center;
+	padding-top: 1px;
+	padding-right: 1px;
+	padding-left: 1px;
+}
+
+#initialsArea{
+	width: 34%;
+}
+
+.initials{
+	display: block;
+    margin-left: auto;
+    margin-right: auto; 
+	caret-color: transparent; 
+	font-size: 200px;
+	width: 200px;
+	height: 200px;
+}
+
+#disp {
+
+	font-weight: bold;
+	font-size: 48px;
+	font-family: "arial",sans-serif;
+	margin-bottom: 20px;
+
+}
+#buttonArea{
+	display: block;
+	width: 100%;
+	height: 100px;
+	margin-left: auto;
+	margin-right: auto;
+	padding: 10px;
+}
+
+#buttonWrap {
+	display:inline-block;
+	text-align: center;
+	/* float: left; */
+	width: 100%;
+	height: 100%;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+
+input.btn {
+	display:inline-block;
+	margin-left: auto;
+	margin-right: auto;
+	width: 100px;
+	height: 80%;
+	/* height: 100%; */
+	font-weight: bold;
+	background-color: #5d00ff;
+	color: #ffffff;
+}
+
+input.btnLeft {
+
+	background-color: #b286ff;
+	color: #000000;
+
+}
+#stop{
+	display: none;
+}
+
+#changeButtonOnOffA {
+	display: none;
+}
+#changeButtonOnOffB {
+	display: block;
+}
+
+#settingArea{
+	display: block;
+	width: 100%;
+	height: 50px;
+}
+
+#settingWrap{
+	display: inline-block;
+	width: 100%;
+	height: 100%;
+}
+
+#themeSpace{
+	width: 100%;
+	height: auto;
+}
+
+#theme{
+	position: relative;
+}
+
+#theme p {
+	/* text-align: center; */
+	display: flex;
+	position: absolute;/*絶対配置*/
+	color: white;/*文字は白に*/
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	font-family: yujiSyuku;
+	font-size: 66px;
+	margin:0;
+	padding:15px;
+	width: 75%;
+}
